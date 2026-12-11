@@ -684,19 +684,6 @@
     },
     {
       "type": "filter",
-      "id": "vp9",
-      "name": "VP9",
-      "groupId": "video-codec",
-      "pattern": "(?i)\\b(vp[\\s._-]?9)\\b",
-      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/VP9_NUVIO.png",
-      "tagColor": "#17191D",
-      "tagStyle": "filled",
-      "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
-    },
-    {
-      "type": "filter",
       "id": "12bit",
       "name": "12Bit",
       "groupId": "bit-depth",
