@@ -207,7 +207,7 @@
       "name": "Dolby Vision",
       "groupId": "video-tech",
       "pattern": "(?i)\\b(dolby\\s*vision|dovi|dv)\\b",
-      "imageURL": "https://raw.githubusercontent.com/leonevz/Elite-Badges/main/Badges/dolby_vision.png",
+      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/DOLBY_VISION.svg",
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
