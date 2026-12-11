@@ -668,6 +668,45 @@
       "isEnabled": true,
       "textColor": "#F5F1E8",
       "borderColor": "#B79A67"
+    },
+    {
+      "type": "filter",
+      "id": "av1",
+      "name": "AV1",
+      "groupId": "video-codec",
+      "pattern": "(?i)\\b(av1|aomedia[\\s._-]?1)\\b",
+      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/AV1_NUVIO.png",
+      "tagColor": "#17191D",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "textColor": "#F5F1E8",
+      "borderColor": "#B79A67"
+    },
+    {
+      "type": "filter",
+      "id": "vp9",
+      "name": "VP9",
+      "groupId": "video-codec",
+      "pattern": "(?i)\\b(vp[\\s._-]?9)\\b",
+      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/VP9_NUVIO.png",
+      "tagColor": "#17191D",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "textColor": "#F5F1E8",
+      "borderColor": "#B79A67"
+    },
+    {
+      "type": "filter",
+      "id": "12bit",
+      "name": "12Bit",
+      "groupId": "bit-depth",
+      "pattern": "(?i)\\b(12[\\s._-]?bit|12b)\\b",
+      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/12BIT_NUVIO.png",
+      "tagColor": "#17191D",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "textColor": "#F5F1E8",
+      "borderColor": "#B79A67"
     }
   ]
 }
