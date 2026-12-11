@@ -490,7 +490,7 @@
     {
       "type": "filter",
       "id": "s-nflx",
-      "name": "🍿 NETFLIX",
+      "name": "NETFLIX",
       "groupId": "streaming",
       "pattern": "(?i)\\b(?:nflx|netflix|nf)(?:[-._ ]?web(?:dl|rip)?)?\\b",
       "imageURL": "https://raw.githubusercontent.com/djgenesis/badges/refs/heads/main/badges/NETFLIX.png",
@@ -503,7 +503,7 @@
     {
       "type": "filter",
       "id": "s-amzn",
-      "name": "🍿 PRIME VIDEO",
+      "name": "PRIME VIDEO",
       "groupId": "streaming",
       "pattern": "(?i)\\b(?:amzn|amazon|prime[\\s._-]?video|prime)(?:[-._ ]?web(?:dl|rip)?)?\\b",
       "imageURL": "https://raw.githubusercontent.com/djgenesis/badges/refs/heads/main/badges/PRIME-VIDEO.png",
@@ -516,7 +516,7 @@
     {
       "type": "filter",
       "id": "s-atvp",
-      "name": "🍿 APPLE TV+",
+      "name": "APPLE TV+",
       "groupId": "streaming",
       "pattern": "(?i)\\b(?:atvp|appletv|apple\\s*tv)(?:[-._ ]?web(?:dl|rip)?)?\\b",
       "imageURL": "https://raw.githubusercontent.com/djgenesis/badges/refs/heads/main/badges/appletv.png",
@@ -529,7 +529,7 @@
     {
       "type": "filter",
       "id": "s-dsnp",
-      "name": "🍿 DISNEY+",
+      "name": "DISNEY+",
       "groupId": "streaming",
       "pattern": "(?i)\\b(?:dsnp|dsny|disney\\+?|disney)(?:[-._ ]?web(?:dl|rip)?)?\\b",
       "imageURL": "https://raw.githubusercontent.com/djgenesis/badges/refs/heads/main/badges/disney.png",
@@ -542,7 +542,7 @@
     {
       "type": "filter",
       "id": "s-hmax",
-      "name": "🍿 MAX",
+      "name": "MAX",
       "groupId": "streaming",
       "pattern": "(?i)\\b(?:hmax|hbomax|hbo\\s*max|hbo|max)(?:[-._ ]?web(?:dl|rip)?)?\\b",
       "imageURL": "https://raw.githubusercontent.com/djgenesis/badges/refs/heads/main/badges/hbomax.png",
@@ -555,7 +555,7 @@
     {
       "type": "filter",
       "id": "s-hulu",
-      "name": "🍿 HULU",
+      "name": "HULU",
       "groupId": "streaming",
       "pattern": "(?i)\\bhulu(?:[-._ ]?web(?:dl|rip)?)?\\b",
       "imageURL": "https://raw.githubusercontent.com/djgenesis/badges/refs/heads/main/badges/hulu.png",
@@ -568,7 +568,7 @@
     {
       "type": "filter",
       "id": "s-pamp",
-      "name": "🍿 PARAMOUNT+",
+      "name": "PARAMOUNT+",
       "groupId": "streaming",
       "pattern": "(?i)\\b(?:pmtp|pamp|paramount\\+?|paramount)(?:[-._ ]?web(?:dl|rip)?)?\\b",
       "imageURL": "https://raw.githubusercontent.com/djgenesis/badges/refs/heads/main/badges/paramount.png",
@@ -581,7 +581,7 @@
     {
       "type": "filter",
       "id": "s-croll",
-      "name": "🍿 CRUNCHY ROLL",
+      "name": "CRUNCHY ROLL",
       "groupId": "streaming",
       "pattern": "(?i)\\b(?:crunch|crunchyroll)(?:[-._ ]?web(?:dl|rip)?)?\\b",
       "imageURL": "https://raw.githubusercontent.com/djgenesis/badges/refs/heads/main/badges/CRUNCHYROL.png",
