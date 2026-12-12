@@ -68,8 +68,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -81,8 +80,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -94,8 +92,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -107,8 +104,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -120,8 +116,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -133,8 +128,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "id": "f2dfc583-54d8-4f46-b3f7-89ddc90b88bd",
@@ -143,7 +137,6 @@
       "pattern": "",
       "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/SONY_BRAVIA_CORE_NUVIO.png?v=3",
       "tagColor": "#17191D",
-      "borderColor": "#B79A67",
       "textColor": "#F5F1E8",
       "tagStyle": "filled",
       "isEnabled": true,
@@ -159,8 +152,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -172,8 +164,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -185,8 +176,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -198,8 +188,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -211,8 +200,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -224,8 +212,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -237,8 +224,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -250,8 +236,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -263,8 +248,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -276,8 +260,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -289,8 +272,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "id": "7d238cf6-cc53-444d-855b-e94029d24802",
@@ -299,7 +281,6 @@
       "pattern": "(?i)\\b(bravia[\\s._-]?core|bcore|sony[\\s._-]?pictures[\\s._-]?core)\\b",
       "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/SONY_BRAVIA_CORE_NUVIO.png?v=3",
       "tagColor": "#17191D",
-      "borderColor": "#B79A67",
       "textColor": "#F5F1E8",
       "tagStyle": "filled",
       "isEnabled": true,
@@ -315,8 +296,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -328,8 +308,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -341,8 +320,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -354,8 +332,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -367,8 +344,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -380,8 +356,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -393,8 +368,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -406,8 +380,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -419,8 +392,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -432,8 +404,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -445,8 +416,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -458,8 +428,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -471,8 +440,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -484,8 +452,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -497,8 +464,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -510,8 +476,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -523,8 +488,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -536,8 +500,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -549,8 +512,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -562,8 +524,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -575,8 +536,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -588,8 +548,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -601,8 +560,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -614,8 +572,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -627,8 +584,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -640,8 +596,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -653,8 +608,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -666,8 +620,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -679,8 +632,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -692,8 +644,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -705,8 +656,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -718,8 +668,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -731,8 +680,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -744,8 +692,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -757,8 +704,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -770,8 +716,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -783,8 +728,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -796,8 +740,7 @@
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
-      "textColor": "#F5F1E8",
-      "borderColor": "#B79A67"
+      "textColor": "#F5F1E8"
     },
     {
       "type": "filter",
@@ -806,7 +749,6 @@
       "tagStyle": "filled",
       "isEnabled": true,
       "textColor": "#F5F1E8",
-      "borderColor": "#B79A67",
       "id": "mpeg2",
       "name": "MPEG-2",
       "pattern": "(?i)\\b(mpeg[\\s._-]?2|mp2v)\\b",
@@ -819,7 +761,6 @@
       "tagStyle": "filled",
       "isEnabled": true,
       "textColor": "#F5F1E8",
-      "borderColor": "#B79A67",
       "id": "vc1",
       "name": "VC-1",
       "pattern": "(?i)\\b(vc[\\s._-]?1|smpte[\\s._-]?421m)\\b",
