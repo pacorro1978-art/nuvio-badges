@@ -399,7 +399,7 @@
       "id": "dts-hd",
       "name": "DTS-HD",
       "groupId": "audio-tech",
-      "pattern": "(?i)\\b(dts[\\s._-]*hd|dtshd)(?![\\s._-]*(ma|master)|ma)\\b",
+      "pattern": "(?i)\\b(dts[\\s._-]*hd|dtshd)(?![\\s._-]*(ma|master|hra)|ma|hra)\\b",
       "imageURL": "https://raw.githubusercontent.com/leonevz/Elite-Badges/main/Badges/dts_hd.png",
       "tagColor": "#17191D",
       "tagStyle": "filled",
@@ -753,6 +753,78 @@
       "name": "VC-1",
       "pattern": "(?i)\\b(vc[\\s._-]?1|smpte[\\s._-]?421m)\\b",
       "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/VC1_NUVIO.png"
+    },
+    {
+      "id": "8k-ultra-hd",
+      "groupId": "resolution",
+      "name": "8K Ultra HD",
+      "pattern": "(?i)\\b(8k|4320p|uhd[\\s._-]?8k)\\b",
+      "imageURL": "",
+      "tagColor": "#17191D",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "textColor": "#F5F1E8",
+      "type": "filter"
+    },
+    {
+      "id": "hlg-hdr",
+      "groupId": "video-tech",
+      "name": "HLG HDR",
+      "pattern": "(?i)\\b(hlg|hybrid[\\s._-]?log[\\s._-]?gamma)\\b",
+      "imageURL": "",
+      "tagColor": "#17191D",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "textColor": "#F5F1E8",
+      "type": "filter"
+    },
+    {
+      "id": "hfr",
+      "groupId": "video-tech",
+      "name": "HFR",
+      "pattern": "(?i)\\b(hfr|high[\\s._-]?frame[\\s._-]?rate|(?:48|50|60|96|100|120)\\s*fps)\\b",
+      "imageURL": "",
+      "tagColor": "#17191D",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "textColor": "#F5F1E8",
+      "type": "filter"
+    },
+    {
+      "id": "flac",
+      "groupId": "audio-tech",
+      "name": "FLAC",
+      "pattern": "(?i)\\bflac\\b",
+      "imageURL": "",
+      "tagColor": "#17191D",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "textColor": "#F5F1E8",
+      "type": "filter"
+    },
+    {
+      "id": "dts-hd-hra",
+      "groupId": "audio-tech",
+      "name": "DTS-HD HRA",
+      "pattern": "(?i)\\bdts[\\s._-]*hd[\\s._-]*hra\\b",
+      "imageURL": "",
+      "tagColor": "#17191D",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "textColor": "#F5F1E8",
+      "type": "filter"
+    },
+    {
+      "id": "alac",
+      "groupId": "audio-tech",
+      "name": "ALAC",
+      "pattern": "(?i)\\b(?:alac|apple[\\s._-]?lossless)\\b",
+      "imageURL": "",
+      "tagColor": "#17191D",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "textColor": "#F5F1E8",
+      "type": "filter"
     }
   ]
 }
