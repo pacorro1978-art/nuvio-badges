@@ -783,7 +783,7 @@
       "groupId": "video-tech",
       "name": "HFR",
       "pattern": "(?i)\\b(hfr|high[\\s._-]?frame[\\s._-]?rate|(?:48|50|60|96|100|120)\\s*fps)\\b",
-      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/HFR_NUVIO.png?utm_source=chatgpt.com",
+      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/HFR_NUVIO.png",
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
