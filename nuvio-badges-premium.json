@@ -652,7 +652,7 @@
       "name": "12Bit",
       "groupId": "bit-depth",
       "pattern": "(?i)\\b(12[\\s._-]?bit|12b)\\b",
-      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/12BIT_NUVIO.png",
+      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/12Bit_transparent.png?v=1",
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
