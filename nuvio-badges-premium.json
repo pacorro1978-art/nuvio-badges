@@ -64,7 +64,7 @@
       "name": "REMUX",
       "groupId": "source",
       "pattern": "(?i)\\bremux\\b",
-      "imageURL": "https://cdn.xperience-app.com/badges/gold/remux.webp",
+      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/REMUX_NUVIO.svg?v=1",
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="280" viewBox="0 0 1600 280">
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff5a8"/><stop offset=".13" stop-color="#ffdc39"/><stop offset=".32" stop-color="#a95c00"/><stop offset=".48" stop-color="#ffe45b"/><stop offset=".7" stop-color="#bd7300"/><stop offset=".9" stop-color="#fff1a0"/><stop offset="1" stop-color="#8a4800"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff9cb"/><stop offset=".35" stop-color="#f8c52c"/><stop offset=".68" stop-color="#b66a00"/><stop offset="1" stop-color="#fff0a0"/></linearGradient>
+ <filter id="depth" x="-10%" y="-25%" width="120%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="3"/><feOffset dx="4" dy="6"/><feComponentTransfer><feFuncA type="linear" slope=".9"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="236" letter-spacing="-8" filter="url(#depth)" paint-order="stroke">
+ <text x="800" y="235" fill="#17100a" stroke="#321900" stroke-width="17">REMUX</text>
+ <text x="800" y="229" fill="url(#gold)" stroke="#ffdf53" stroke-width="5">REMUX</text>
+ <text x="800" y="222" fill="none" stroke="url(#shine)" stroke-width="2.2" opacity=".95">REMUX</text>
+</g>
+</svg>
