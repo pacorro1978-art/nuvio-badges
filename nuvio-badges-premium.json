@@ -795,7 +795,7 @@
       "groupId": "audio-tech",
       "name": "FLAC",
       "pattern": "(?i)\\bflac\\b",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/FLAC_NUVIO.png",
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
