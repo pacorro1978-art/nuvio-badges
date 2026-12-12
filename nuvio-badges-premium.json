@@ -363,7 +363,7 @@
       "id": "dolby-digital",
       "name": "Dolby Digital",
       "groupId": "audio-tech",
-      "pattern": "(?i)\\b(dd[\\s._-]*[0-9][\\s._-]*[0-9]|dd|dolby[\\s._-]*digital|(?<!e)ac-?3)(?![\\s._-]*(?:plus|\\+|p)\\b|[a-z])",
+      "pattern": "(?i)\\b(dd[\\s._-]*[0-9][\\s._-]*[0-9]|dd|dolby[\\s._-]*digital|(?<!e-)(?<!e)ac-?3)(?![\\s._-]*(?:plus|\\+|p)\\b|[a-z])",
       "imageURL": "https://raw.githubusercontent.com/leonevz/Elite-Badges/main/Badges/dolby_digital.png",
       "tagColor": "#17191D",
       "tagStyle": "filled",
