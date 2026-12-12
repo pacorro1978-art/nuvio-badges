@@ -435,7 +435,7 @@
       "id": "71-audio",
       "name": "7.1 Audio",
       "groupId": "audio-channels",
-      "pattern": "(?i)\\\\b(7\\\\.1|7-1|8ch|8\\\\s*channel)\\\\b(?![.-]\\\\d)",
+      "pattern": "(?i)\\b(7\\.1|7-1|8ch|8\\s*channel)\\b(?![.-]\\d)",
       "imageURL": "https://raw.githubusercontent.com/leonevz/Elite-Badges/main/Badges/7_1_audio.png",
       "tagColor": "#17191D",
       "tagStyle": "filled",
