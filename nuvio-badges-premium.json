@@ -76,7 +76,7 @@
       "name": "Blu-ray Disc",
       "groupId": "source",
       "pattern": "(?i)\\b(blu[\\s._-]?ray|bluray|bdrip|bdremux)\\b",
-      "imageURL": "https://raw.githubusercontent.com/leonevz/Elite-Badges/main/Badges/blu_ray_disc.png",
+      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/BLU_RAY_DISC_NUVIO.png?v=1",
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
