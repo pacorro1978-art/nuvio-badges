@@ -90,7 +90,7 @@
       "name": "WEB-DL",
       "groupId": "source",
       "pattern": "(?i)\\b(web[\\s._-]?dl|webdl)\\b",
-      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/WEB_DL_NUVIO_TRANSPARENTE_OPTIMIZADA.png",
+      "imageURL": "https://raw.githubusercontent.com/leonevz/Elite-Badges/main/Badges/WEBDL_transparent_4x.png",
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
