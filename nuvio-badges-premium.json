@@ -707,6 +707,97 @@
       "isEnabled": true,
       "textColor": "#F5F1E8",
       "borderColor": "#B79A67"
+    },
+    {
+      "type": "filter",
+      "id": "aac",
+      "name": "AAC",
+      "groupId": "audio-tech",
+      "pattern": "(?i)\\b(he[\\s._-]?)?aac(?![a-z])",
+      "imageURL": "https://raw.githubusercontent.com/jsaxon2/nuvio-badges/main/Badges/aac.png",
+      "tagColor": "#17191D",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "textColor": "#F5F1E8",
+      "borderColor": "#B79A67"
+    },
+    {
+      "type": "filter",
+      "id": "pcm",
+      "name": "PCM",
+      "groupId": "audio-tech",
+      "pattern": "(?i)\\bl?pcm(?![a-z])",
+      "imageURL": "https://raw.githubusercontent.com/jsaxon2/nuvio-badges/main/Badges/pcm_matched.png",
+      "tagColor": "#17191D",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "textColor": "#F5F1E8",
+      "borderColor": "#B79A67"
+    },
+    {
+      "type": "filter",
+      "id": "passthrough",
+      "name": "Passthrough",
+      "groupId": "audio-tech",
+      "pattern": "(?i)\\bpassthrough\\b",
+      "imageURL": "https://raw.githubusercontent.com/jsaxon2/nuvio-badges/main/Badges/passthrough.png",
+      "tagColor": "#17191D",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "textColor": "#F5F1E8",
+      "borderColor": "#B79A67"
+    },
+    {
+      "type": "filter",
+      "id": "mp3",
+      "name": "MP3",
+      "groupId": "audio-tech",
+      "pattern": "(?i)\\bmp3\\b",
+      "imageURL": "https://raw.githubusercontent.com/jsaxon2/nuvio-badges/main/Badges/mp3.png",
+      "tagColor": "#17191D",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "textColor": "#F5F1E8",
+      "borderColor": "#B79A67"
+    },
+    {
+      "type": "filter",
+      "id": "peacock",
+      "name": "Peacock",
+      "groupId": "streaming",
+      "pattern": "(?i)\\b(pcok|peacock)\\b",
+      "imageURL": "https://raw.githubusercontent.com/IsaiahM786/Elite-Badges/main/Badges/Peacock-V7.png",
+      "tagColor": "#17191D",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "textColor": "#F5F1E8",
+      "borderColor": "#B79A67"
+    },
+    {
+      "type": "filter",
+      "id": "starz",
+      "name": "Starz",
+      "groupId": "streaming",
+      "pattern": "(?i)\\b(stz|starz)\\b",
+      "imageURL": "https://raw.githubusercontent.com/IsaiahM786/Elite-Badges/main/Badges/Starz-V6.png",
+      "tagColor": "#17191D",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "textColor": "#F5F1E8",
+      "borderColor": "#B79A67"
+    },
+    {
+      "type": "filter",
+      "id": "discovery-plus",
+      "name": "Discovery+",
+      "groupId": "streaming",
+      "pattern": "(?i)\\b(dscp|dply|discovery\\+|discoveryplus)\\b",
+      "imageURL": "https://raw.githubusercontent.com/IsaiahM786/Elite-Badges/main/Badges/discovery+-V4.png",
+      "tagColor": "#17191D",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "textColor": "#F5F1E8",
+      "borderColor": "#B79A67"
     }
   ]
 }
