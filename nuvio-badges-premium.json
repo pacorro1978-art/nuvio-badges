@@ -160,7 +160,7 @@
       "name": "1080p Full HD",
       "groupId": "resolution",
       "pattern": "(?i)\\b(1080p|fhd|full\\s*hd)\\b",
-      "imageURL": "https://raw.githubusercontent.com/leonevz/Elite-Badges/main/Badges/1080p_full_hd.png",
+      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/1080P_FULL_HD_NUVIO.svg?v=1",
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
