@@ -819,7 +819,7 @@
       "groupId": "audio-tech",
       "name": "ALAC",
       "pattern": "(?i)\\b(?:alac|apple[\\s._-]?lossless)\\b",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/ALAC_NUVIO.png",
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
