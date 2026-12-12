@@ -756,6 +756,18 @@
     },
     {
       "type": "filter",
+      "id": "skyshowtime",
+      "name": "SkyShowtime",
+      "groupId": "streaming",
+      "pattern": "(?i)(?<![a-z0-9])(?:skyshowtime|sky[\\s._-]*showtime|skst)(?![a-z0-9])",
+      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/SKYSHOWTIME_NUVIO.png",
+      "tagColor": "#17191D",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "textColor": "#F5F1E8"
+    },
+    {
+      "type": "filter",
       "id": "s-hulu",
       "name": "HULU",
       "groupId": "streaming",
