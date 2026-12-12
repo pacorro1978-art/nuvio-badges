@@ -131,18 +131,6 @@
       "textColor": "#F5F1E8"
     },
     {
-      "id": "f2dfc583-54d8-4f46-b3f7-89ddc90b88bd",
-      "groupId": "source",
-      "name": "Bravia Core",
-      "pattern": "",
-      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/SONY_BRAVIA_CORE_NUVIO.png?v=3",
-      "tagColor": "#17191D",
-      "textColor": "#F5F1E8",
-      "tagStyle": "filled",
-      "isEnabled": true,
-      "type": "filter"
-    },
-    {
       "type": "filter",
       "id": "4k-ultra-hd",
       "name": "4K Ultra HD",
