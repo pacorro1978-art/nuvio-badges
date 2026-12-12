@@ -798,6 +798,32 @@
       "isEnabled": true,
       "textColor": "#F5F1E8",
       "borderColor": "#B79A67"
+    },
+    {
+      "type": "filter",
+      "groupId": "video-codec",
+      "tagColor": "#17191D",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "textColor": "#F5F1E8",
+      "borderColor": "#B79A67",
+      "id": "mpeg2",
+      "name": "MPEG-2",
+      "pattern": "(?i)\\b(mpeg[\\s._-]?2|mp2v)\\b",
+      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/MPEG2_NUVIO.png"
+    },
+    {
+      "type": "filter",
+      "groupId": "video-codec",
+      "tagColor": "#17191D",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "textColor": "#F5F1E8",
+      "borderColor": "#B79A67",
+      "id": "vc1",
+      "name": "VC-1",
+      "pattern": "(?i)\\b(vc[\\s._-]?1|smpte[\\s._-]?421m)\\b",
+      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/VC1_NUVIO.png"
     }
   ]
 }
