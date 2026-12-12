@@ -759,7 +759,7 @@
       "groupId": "resolution",
       "name": "8K Ultra HD",
       "pattern": "(?i)\\b(8k|4320p|uhd[\\s._-]?8k)\\b",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/8K_ULTRA_HD_NUVIO.png?v=1",
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
