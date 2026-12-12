@@ -264,7 +264,7 @@
     },
     {
       "id": "7d238cf6-cc53-444d-855b-e94029d24802",
-      "groupId": "video-tech",
+      "groupId": "streaming",
       "name": "Bravia Core",
       "pattern": "(?i)\\b(bravia[\\s._-]?core|bcore|sony[\\s._-]?pictures[\\s._-]?core)\\b",
       "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/SONY_BRAVIA_CORE_NUVIO.png?v=3",
