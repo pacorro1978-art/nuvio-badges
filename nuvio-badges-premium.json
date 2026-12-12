@@ -771,7 +771,7 @@
       "groupId": "video-tech",
       "name": "HLG HDR",
       "pattern": "(?i)\\b(hlg|hybrid[\\s._-]?log[\\s._-]?gamma)\\b",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/HLG_HDR_NUVIO.png?utm_source=chatgpt.com",
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
