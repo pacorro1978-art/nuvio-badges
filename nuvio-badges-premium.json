@@ -584,7 +584,7 @@
       "name": "PRIME VIDEO",
       "groupId": "streaming",
       "pattern": "(?i)\\b(?:amzn|amazon|prime[\\s._-]?video|prime)(?:[-._ ]?web(?:dl|rip)?)?\\b",
-      "imageURL": "https://raw.githubusercontent.com/djgenesis/badges/refs/heads/main/badges/PRIME-VIDEO.png",
+      "imageURL": "https://raw.githubusercontent.com/IsaiahM786/Elite-Badges/main/Badges/Prime%20Video-V5.png",
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
