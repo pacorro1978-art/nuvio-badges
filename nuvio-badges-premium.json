@@ -807,7 +807,7 @@
       "groupId": "audio-tech",
       "name": "DTS-HD HRA",
       "pattern": "(?i)\\bdts[\\s._-]*hd[\\s._-]*hra\\b",
-      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/DTS_HD_HRA_NUVIO.png",
+      "imageURL": "https://raw.githubusercontent.com/pacorro1978-art/nuvio-badges/main/DTS_HD_HRA_NUVIO.png?utm_source=chatgpt.com",
       "tagColor": "#17191D",
       "tagStyle": "filled",
       "isEnabled": true,
